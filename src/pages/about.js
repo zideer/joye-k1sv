@@ -107,7 +107,7 @@ export const aboutPage = {
             </div>
           </div>
           <figure class="about-hero__image">
-            <img src="${asset('images/decorations/desk.webp')}" alt="家里的书桌：摊开的图画本、蜡笔、一杯温牛奶和窗台上的小盆栽" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/decorations/desk.webp')}" alt="家里的书桌：画着米老师和向日葵的明信片、一盒蜡笔、一张要送给老师的照片，窗台上开着向日葵" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sun')} 一本翻开的书，一盒蜡笔，一整个夏天。</figcaption>
           </figure>
         </div>
