@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zideer.github.io/joye-k1s2/sitemap.xml
+Sitemap: https://zideer.github.io/joye-k1sv/sitemap.xml

@@ -19,7 +19,7 @@ export const notFoundPage = {
           <a class="button button--ghost" href="#/stories">${icon('book')} 打开故事目录</a>
           <button class="button button--ghost" type="button" data-random-story>${icon('shuffle')} 随机读一篇</button>
         </div>
-        <p class="not-found__hint">或者，从第 1 篇开始：<a href="#/stories/1">《新学期，我有一位米老师》</a></p>
+        <p class="not-found__hint">或者，从第 1 篇开始：<a href="#/stories/1">《放假第一天，蝉在树上唱歌》</a></p>
       </div>
     </div>
   `
